@@ -47,6 +47,7 @@ html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{word-break:auto-phrase}
 /* Calls to action */
 .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
 .soon{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--neu);font-weight:700;font-size:16px}
+.store{display:inline-flex;align-items:center;min-height:48px;border-radius:8px}.store img{display:block;height:40px;width:auto}
 .more-link{font-weight:700;text-decoration:none}
 
 /* Home: hero, with the logo's page turn from the first launch (about 2.6 s, once). */

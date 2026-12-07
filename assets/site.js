@@ -46,7 +46,8 @@
 
   // Level pages: the pace chips work out how long the level takes.
   document.querySelectorAll("[data-pace]").forEach(function (box) {
-    var words = Number(box.getAttribute("data-words"));
+    // A plain number; any thousands separator is dropped, since Number("2,059") is NaN (M12.90e).
+    var words = Number(String(box.getAttribute("data-words")).replace(/\D/g, ""));
     var out = box.querySelector("[data-pace-out]");
     box.querySelectorAll("button[data-per-day]").forEach(function (chip) {
       chip.addEventListener("click", function () {
