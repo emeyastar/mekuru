@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mekuruapp.com/</loc></url>
-<url><loc>https://mekuruapp.com/features/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/n5/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/n4/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/n3/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/n2/</loc></url>
-<url><loc>https://mekuruapp.com/jlpt/n1/</loc></url>
-<url><loc>https://mekuruapp.com/sources/</loc></url>
-<url><loc>https://mekuruapp.com/support/</loc></url>
-<url><loc>https://mekuruapp.com/privacy/</loc></url>
-<url><loc>https://mekuruapp.com/terms/</loc></url>
-<url><loc>https://mekuruapp.com/ja/</loc></url>
-<url><loc>https://mekuruapp.com/ja/features/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/n5/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/n4/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/n3/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/n2/</loc></url>
-<url><loc>https://mekuruapp.com/ja/jlpt/n1/</loc></url>
-<url><loc>https://mekuruapp.com/ja/sources/</loc></url>
-<url><loc>https://mekuruapp.com/ja/support/</loc></url>
-<url><loc>https://mekuruapp.com/ja/privacy/</loc></url>
-<url><loc>https://mekuruapp.com/ja/terms/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://mekuruapp.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/"/></url>
+<url><loc>https://mekuruapp.com/features/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/features/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/features/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/n5/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n5/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n5/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/n4/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n4/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n4/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/n3/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n3/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n3/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/n2/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n2/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n2/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/n1/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n1/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n1/"/></url>
+<url><loc>https://mekuruapp.com/jlpt/dates/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/dates/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/dates/"/></url>
+<url><loc>https://mekuruapp.com/kana/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/kana/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/kana/"/></url>
+<url><loc>https://mekuruapp.com/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/press/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/press/"/></url>
+<url><loc>https://mekuruapp.com/sources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/sources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/sources/"/></url>
+<url><loc>https://mekuruapp.com/support/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/support/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/support/"/></url>
+<url><loc>https://mekuruapp.com/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/privacy/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/privacy/"/></url>
+<url><loc>https://mekuruapp.com/terms/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/terms/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/terms/"/></url>
+<url><loc>https://mekuruapp.com/ja/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/"/></url>
+<url><loc>https://mekuruapp.com/ja/features/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/features/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/features/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/n5/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n5/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n5/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/n4/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n4/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n4/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/n3/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n3/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n3/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/n2/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n2/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n2/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/n1/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/n1/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/n1/"/></url>
+<url><loc>https://mekuruapp.com/ja/jlpt/dates/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/jlpt/dates/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/jlpt/dates/"/></url>
+<url><loc>https://mekuruapp.com/ja/kana/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/kana/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/kana/"/></url>
+<url><loc>https://mekuruapp.com/ja/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/press/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/press/"/></url>
+<url><loc>https://mekuruapp.com/ja/sources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/sources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/sources/"/></url>
+<url><loc>https://mekuruapp.com/ja/support/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/support/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/support/"/></url>
+<url><loc>https://mekuruapp.com/ja/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/privacy/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/privacy/"/></url>
+<url><loc>https://mekuruapp.com/ja/terms/</loc><xhtml:link rel="alternate" hreflang="en" href="https://mekuruapp.com/terms/"/><xhtml:link rel="alternate" hreflang="ja" href="https://mekuruapp.com/ja/terms/"/></url>
 </urlset>

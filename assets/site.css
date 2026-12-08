@@ -195,3 +195,20 @@ section h2.r{font-size:24px;margin:0 0 12px}
 .field .fill{transform:none}.field .text{color:var(--onshu)}.field .ok{transform:none}.slip{opacity:1}.slip svg path{stroke-dashoffset:0}.check .now{opacity:0}.check .then{opacity:1}
 .add .done,.p-learn{opacity:1}.state .p-new{opacity:0}
 }
+
+/* Growth pages (claude/growth-site): the kana chart, the JLPT dates table and the press kit. */
+.jump{margin:0 0 8px;font-weight:700}
+.kana-set{margin:26px 0 8px}.kana-set h2{font-size:28px;margin:0 0 4px}.kana-set h3{font-size:16px;color:var(--ink2);margin:18px 0 8px}
+.kana-grid{display:grid;gap:0;padding:6px;grid-template-columns:repeat(5,minmax(0,1fr))}.kana-grid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kc{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:86px;padding:8px 4px;border-radius:14px}
+.kc .kl{font-size:34px;line-height:1.1}.kc .rm{font-size:14px;color:var(--ink2)}
+.kc .say{position:absolute;inset:0;width:auto;height:auto;border-radius:14px;opacity:0}.kc .say:hover,.kc .say:focus-visible{opacity:1;background:color-mix(in srgb,var(--ai) 8%,transparent)}
+.kc .say .icon{position:absolute;right:6px;top:6px;width:16px;height:16px}
+.kana-grid .gap{min-height:86px}
+.dates table{width:100%;border-collapse:collapse;margin:10px 0}.dates th,.dates td{text-align:left;vertical-align:top;padding:10px 8px;border-top:1px solid var(--rule)}
+.dates th{width:36%;font-weight:700}.dates td{color:var(--ink)}.dates h2{margin-top:30px}
+.source{font-size:14px;color:var(--ink2);margin-top:6px}
+.facts{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:8px 16px;margin:0}.facts dt{font-weight:700}.facts dd{margin:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin:14px 0}
+.shots a{display:flex;flex-direction:column;gap:4px;text-decoration:none;font-size:13px;color:var(--ink2)}.shots img{border-radius:12px;box-shadow:var(--rest)}
+@media (max-width:520px){.facts{grid-template-columns:1fr}.facts dd{margin-bottom:8px}.dates th{width:42%}}
