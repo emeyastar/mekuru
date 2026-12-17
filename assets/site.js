@@ -72,6 +72,108 @@
   measure();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
 
+  // 0.2.0's look (direction A). The reading line under the bar fills as you read, where CSS can't drive it
+  // (no scroll timelines, or Reduce Motion, which switches the CSS animation off).
+  var line = document.querySelector(".progress i");
+  if (line && (still.matches || !(window.CSS && CSS.supports && CSS.supports("animation-timeline: scroll()")))) {
+    var follow = function () {
+      var room = document.documentElement.scrollHeight - window.innerHeight;
+      line.style.setProperty("--p", room > 0 ? String(Math.min(1, window.scrollY / room)) : "0");
+    };
+    window.addEventListener("scroll", follow, { passive: true });
+    follow();
+  }
+
+  // The Features menu and the phone's menu close on a click outside them, on Escape, and after a link is chosen.
+  var menus = document.querySelectorAll("details.feat, details.sheet");
+  function closeMenus(except) {
+    menus.forEach(function (menu) { if (menu !== except) menu.open = false; });
+  }
+  document.addEventListener("click", function (event) {
+    var inside = event.target.closest && event.target.closest("details.feat, details.sheet");
+    closeMenus(inside);
+    if (event.target.closest && event.target.closest(".menu a, .cards a")) closeMenus(null);
+  });
+  document.addEventListener("keydown", function (event) { if (event.key === "Escape") closeMenus(null); });
+
+  // What's new: the three cards are dealt in as they come into view, where CSS can't do it on scroll.
+  if (!scrollTimeline && !still.matches && "IntersectionObserver" in window) {
+    var dealing = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var cards = entry.target.querySelectorAll(".deal");
+        cards.forEach(function (card, index) {
+          setTimeout(function () { card.classList.add("seen"); card.classList.remove("wait"); }, index * 120);
+        });
+        dealing.unobserve(entry.target);
+      });
+    }, { rootMargin: "0px 0px -15% 0px" });
+    document.querySelectorAll(".news").forEach(function (hand) {
+      if (hand.getBoundingClientRect().top > window.innerHeight) {
+        hand.querySelectorAll(".deal").forEach(function (card) { card.classList.add("wait"); });
+        dealing.observe(hand);
+      }
+    });
+  }
+
+  // The tour: one phone stays put and turns to the page of the step in the middle of the screen.
+  var pages = document.querySelectorAll(".pages img");
+  if (pages.length && "IntersectionObserver" in window) {
+    var showing = 0;
+    var turnTo = function (index) {
+      if (index === showing) return;
+      pages.forEach(function (page, i) {
+        page.classList.toggle("on", i === index);
+        page.classList.toggle("gone", i < index);
+      });
+      showing = index;
+    };
+    var steps = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) turnTo(Number(entry.target.getAttribute("data-page")));
+      });
+    }, { rootMargin: "-45% 0px -45% 0px" });
+    document.querySelectorAll(".tour .step[data-page]").forEach(function (step) { steps.observe(step); });
+  }
+
+  // Try a question: the choice is marked in red ink's colours, the stamp presses in, then the explanation.
+  document.querySelectorAll(".qcard").forEach(function (card) {
+    var answer = card.getAttribute("data-answer");
+    var choices = card.querySelectorAll(".choice");
+    var why = card.querySelector(".why");
+    var stamp = null;
+    choices.forEach(function (choice) {
+      choice.addEventListener("click", function () {
+        var right = choice.getAttribute("data-n") === answer;
+        choices.forEach(function (other) {
+          other.disabled = true;
+          var mark = other.querySelector(".m");
+          if (other.getAttribute("data-n") === answer) { other.classList.add("right"); mark.textContent = "✓"; }
+          else if (other === choice) { other.classList.add("wrong"); mark.textContent = "✗"; }
+        });
+        stamp = document.createElement("div");
+        stamp.className = "hanko " + (right ? "ok" : "more");
+        stamp.setAttribute("aria-hidden", "true");
+        stamp.innerHTML = '<span class="kl" lang="ja">' + card.getAttribute(right ? "data-ok" : "data-more") + "</span>";
+        card.appendChild(stamp);
+        why.hidden = false;
+        var said = card.querySelector("[data-said]");
+        if (said) said.textContent = card.getAttribute(right ? "data-right" : "data-wrong");
+      });
+    });
+    var again = card.querySelector("[data-again]");
+    if (again) again.addEventListener("click", function () {
+      choices.forEach(function (choice) {
+        choice.disabled = false;
+        choice.classList.remove("right", "wrong");
+        choice.querySelector(".m").textContent = "";
+      });
+      if (stamp) stamp.remove();
+      why.hidden = true;
+      choices[0].focus();
+    });
+  });
+
   // Speaker buttons use this device's own Japanese voice, and stay hidden where it has none.
   var speech = window.speechSynthesis;
   var buttons = document.querySelectorAll("button[data-say]");
