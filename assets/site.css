@@ -255,6 +255,10 @@ main p a,main li a{overflow-wrap:break-word}
 .cards a .tag{position:absolute;left:12px;top:0;border-radius:0 0 8px 8px}.cards a b{font:800 19px ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN",system-ui,sans-serif}.cards a span.l{display:block;font-size:14px;color:var(--ink2);margin-top:2px}
 .cards a:nth-child(2){animation-delay:.05s}.cards a:nth-child(3){animation-delay:.1s}.cards a:nth-child(4){animation-delay:.15s}.cards a:nth-child(5){animation-delay:.2s}.cards a:nth-child(6){animation-delay:.25s}
 @media (max-width:899px){.links,.topbar .in>.lang{display:none}.sheet{display:block}.topbar .brand .nm small{display:none}.get{min-height:42px;padding:0 14px}.topbar .in{gap:8px}}
+/* Phone bar (emeya, 2026-12-20: "the top bar looks broken"): the logo on the left, Get Mekuru and the menu button
+   together at the right edge, the button's words on one line; on the narrowest phones the logo stands alone. */
+@media (max-width:899px){.topbar .brand{margin-right:auto;min-width:0}.get{white-space:nowrap;flex:none}.sheet{flex:none}}
+@media (max-width:400px){.topbar .brand .nm{display:none}.topbar .in{padding-left:8px}}
 
 /* Home: the hero's art, the phone with two word cards that turn. */
 .new-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--card);box-shadow:var(--rest);color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}
@@ -279,6 +283,12 @@ main p a,main li a{overflow-wrap:break-word}
 .nc:hover .face{transform:translateY(-4px)}.nc .face{transition:transform .28s cubic-bezier(.3,.9,.3,1)}
 @supports (animation-timeline:view()){.deal{animation:deal linear both;animation-timeline:view();animation-range:entry 5% cover 30%}.deal:nth-child(2){animation-range:entry 12% cover 36%}.deal:nth-child(3){animation-range:entry 19% cover 42%}}
 .js .deal.wait{opacity:0;transform:translate(-80px,60px) rotate(-10deg)}.js .deal.seen{transition:opacity .5s ease-out,transform .6s cubic-bezier(.2,.9,.3,1.2)}
+/* One card under another on a phone: each rises into place as it comes on screen, without the sideways deal,
+   which left a card off to the side and tilted while it was being read. */
+@media (max-width:699px){
+@supports (animation-timeline:view()){.deal,.deal:nth-child(2),.deal:nth-child(3){animation-name:dealup;animation-range:entry 0% entry 80%}}
+.js .deal.wait{transform:translateY(28px)}}
+@keyframes dealup{from{opacity:0;transform:translateY(28px)}}
 
 /* Home: try a practice question. The red ink marks it, the stamp presses in, the explanation follows. */
 .try{background:var(--aiT);padding:72px 0}.try .kicker{color:var(--onAiT)}.try h2{margin:6px 0 22px;font-size:30px;line-height:1.15;color:var(--ink)}
