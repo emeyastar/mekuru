@@ -259,10 +259,14 @@ main p a,main li a{overflow-wrap:break-word}
 .cards .lang a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;border-radius:999px;background:transparent;box-shadow:none;animation:none;color:var(--ink2);font-size:16px}
 .cards .lang a[aria-current]{background:var(--card);color:var(--ink);font-weight:700;box-shadow:var(--rest)}
 .cards a:nth-child(2){animation-delay:.05s}.cards a:nth-child(3){animation-delay:.1s}.cards a:nth-child(4){animation-delay:.15s}.cards a:nth-child(5){animation-delay:.2s}.cards a:nth-child(6){animation-delay:.25s}
-@media (max-width:899px){.links,.topbar .in>.lang{display:none}.sheet{display:block}.topbar .brand .nm small{display:none}.get{min-height:42px;padding:0 14px}.topbar .in{gap:8px}}
+/* The full bar needs about 1,210 pt in English (1,060 in Japanese); below 1,240 the links go in the menu, so it never
+   wraps onto a second row and grows over the tour's sticky phone (emeya's iPad Pro in portrait, 2026-12-20). */
+@media (max-width:1239px){.links,.topbar .in>.lang{display:none}.sheet{display:block}.topbar .brand .nm small{display:none}.get{min-height:42px;padding:0 14px}.topbar .in{gap:8px}}
 /* Phone bar (emeya, 2026-12-20: "the top bar looks broken"): the logo on the left, Get Mekuru and the menu button
    together at the right edge, the button's words on one line; on the narrowest phones the logo stands alone. */
-@media (max-width:899px){.topbar .brand{margin-right:auto;min-width:0}.get{white-space:nowrap;flex:none}.sheet{flex:none}}
+@media (max-width:1239px){.topbar .brand{margin-right:auto;min-width:0}.get{white-space:nowrap;flex:none}.sheet{flex:none}}
+/* On a tablet the menu opens as a panel under the menu button, not a sheet across the whole bar. */
+@media (min-width:600px) and (max-width:1239px){.cards{left:auto;width:420px}}
 @media (max-width:400px){.topbar .brand .nm{display:none}.topbar .in{padding-left:8px}}
 
 /* Home: the hero's art, the phone with two word cards that turn. */
